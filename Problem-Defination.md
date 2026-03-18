@@ -120,22 +120,10 @@ The machine must be **built within a limited budget** and should be able to **op
 | 06 | Hold and support the drawing paper securely. |
 # Problem Definition
 
-Design a **Spirograph Machine** that is capable of producing accurate and high-quality geometric designs with minimal vibration and a compact structure. The machine should be portable and user-friendly so that it can be easily used by students or beginners.
-
-The machine must operate within the specified **budget, size limitations, and number of components**. It should also be able to **run continuously for a minimum number of hours** without interruption.
-
-The system should support **variable radius design**, allowing the creation of different spiral patterns. It should produce **good geometric patterns with smooth curves**.
-
-The machine must also provide **variable speed rotation**, making it possible to control the drawing speed. In addition, the mechanism should allow **easy changing of geometric patterns**.
-
-Finally, the design must include a **stable pen holding mechanism** so that the pen remains steady during operation and produces clean and precise drawings.
+### Problem Definition Version 1.3
 ## Problem Definition
 
-Design a **Spirograph Machine** capable of producing **accurate and high-quality geometric designs** with minimal vibration and a compact structure. The machine should be **portable and user-friendly**, allowing students or beginners to easily create different spirograph patterns.
 
-The machine must be developed within a **low-cost budget (less than ₹2000)** and should not exceed the specified **size dimensions of 30 cm × 30 cm × 20 cm**. The design should also minimize the **number of components** to keep the system simple and economical.
 
-The machine should be capable of **continuous operation for at least one hour** without interruption. It should support **variable radius design**, allowing the creation of different spiral patterns.
-
-Additionally, the system should produce **smooth and symmetric geometric patterns**, include **variable speed rotation**, and allow **easy changing of geometric patterns** through adjustable gears or mechanisms. A **stable pen holding mechanism** must also be provided to ensure clean and precise drawings.
+Design a **Spirograph Machine** capable of producing **accurate and high-quality geometric designs** with minimal vibration and a compact structure. The machine should be **portable and user-friendly**.The machine must be developed within a **low-cost budget (less than ₹2000)** and should not exceed the specified **size dimensions of 30 cm × 30 cm × 20 cm**. The design should also minimize the **number of components** to keep the system simple and economical.The machine should be capable of **continuous operation for at least one hour** without interruption. It should support **variable radius design**, allowing the creation of different spiral patterns.Additionally, the system should produce **smooth and symmetric geometric patterns**, include **variable speed rotation**, and allow **easy changing of geometric patterns** through adjustable gears or mechanisms. A **stable pen holding mechanism** must also be provided to ensure clean and precise drawings.
 
